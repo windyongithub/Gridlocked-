@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="/">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>December 26, 2026 &middot; Hello, Fellow Humans (Themeless)</title>
+    <link rel="icon" href="biggridlogo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<base href="/">
+<body class="puzzle-page">
+    <nav>
+        <div class="nav-left">
+            <img src="biggridlogo.png">
+            <a href="index.html">Home</a>
+            <a href="allxw.html">All</a>
+            <a href="about.html">About</a>
+        </div>
+        <div class="nav-right">
+            <a href="submissions.html">Submission</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="puzzle-header">
+            <h1>Hello, Fellow Humans (Themeless)</h1>
+            <p class="puzzle-meta">By Zachary Edward-Brown and the &middot; December 26, 2026</p>
+        </div>
+
+        <div class="puzzle-notes" id="notes"></div>
+        <script type="text/markdown" id="notes-source">*Constructor Notes*:
+
+**ZEB**: This is one of those OG summer puzzles from pre-launch that we still have in our backlog and publish every once in a while. It's very interesting to me to see how GL cluing has changed in six months. Originally, puzzles were supposed to be super easy, which is why almost everything in this puzzle is clued straight definition-style. I really like the general direction we've gone, though, and if I could redo this puzzle with the I would probably add a lot more spice and sizzle in the clues. Anyway, major major props to the for creating this beautiful grid, and I wrote most of the clues. If you like this puzzle, the and I have a few more collabs lined up at various outlets, so be on the lookout for that! Hope y'all enjoy :)
+
+**the**: if yesterday was christmas, and the day before that was christmas eve, does that make today christmas eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve eve?
+
+
+*Thanks to Frisco17 for test-solving*</script>
+
+        <div class="puzzle-embed">
+            <iframe style="height: 90vh; width: 100%;" src="https://crosshare.org/embed/yBVz7IrBWd0ZLXDN61bm/5AvX59Oyi0S7NY3QrTWJs8QMwvp1" frameborder="0" allowfullscreen="true" allowtransparency="true" allow="clipboard-write *"></iframe>        </div>
+    </main>
+
+    <footer>
+        <div>gridlockedcrosswords [at] gmail [dot] com</div>
+        <div><i>Gridlocked!</i></div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+    <script>
+        var mdSource = document.getElementById('notes-source');
+        var notesEl = document.getElementById('notes');
+        if (mdSource && notesEl) {
+            notesEl.innerHTML = marked.parse(mdSource.textContent.trim());
+        }
+    </script>
+</body>
+</html>
