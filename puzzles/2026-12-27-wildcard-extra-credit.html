@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="/">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>December 27, 2026 &middot; Wildcard: Extra Credit</title>
+    <link rel="icon" href="biggridlogo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<base href="/">
+<body class="puzzle-page">
+    <nav>
+        <div class="nav-left">
+            <img src="biggridlogo.png">
+            <a href="index.html">Home</a>
+            <a href="allxw.html">All</a>
+            <a href="about.html">About</a>
+        </div>
+        <div class="nav-right">
+            <a href="submissions.html">Submission</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="puzzle-header">
+            <h1>Wildcard: Extra Credit</h1>
+            <p class="puzzle-meta">By Adam Shapiro &middot; December 27, 2026</p>
+        </div>
+
+        <div class="puzzle-notes" id="notes"></div>
+        <script type="text/markdown" id="notes-source">*Constructor's Note*: Delighted to be making my debut in Gridlocked. I really like what the team is building here, and it's great to be able to have a little more fun with clues than some other outlets allow.
+
+I'd also like to offer a big thank you to Peter Gordon at Fireball. He published a different implementation of this theme last September, which was my debut published crossword. This was my original idea for implementing the theme, and I love both versions, so I'm very grateful to Peter for graciously allowing me to publish this version here. If you like really hard crosswords and can spare $44, now would be a great time to subscribe to Fireball for 2027. Many of the most memorable puzzles I've ever done have come from Fireball.
+
+One note on the fill. The person referenced at 29-A has to have been one of the funniest politicians in US history. She once described George Bush as having been "born with a silver foot in his mouth." For those interested in politics, the story of her upset victory to become Texas Governor in 1990 is well told in the book "Molly Ivins Can't Say That, Can She?", a hugely entertaining series of stories about old-school Texas politics.
+
+
+
+*Thanks to leo tsai for test-solving*</script>
+
+        <div class="puzzle-embed">
+            <iframe style="height: 90vh; width: 100%;" src="https://crosshare.org/embed/u2BQeM0IjYZ9d77j9qVJ/5AvX59Oyi0S7NY3QrTWJs8QMwvp1" frameborder="0" allowfullscreen="true" allowtransparency="true" allow="clipboard-write *"></iframe>        </div>
+    </main>
+
+    <footer>
+        <div>gridlockedcrosswords [at] gmail [dot] com</div>
+        <div><i>Gridlocked!</i></div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+    <script>
+        var mdSource = document.getElementById('notes-source');
+        var notesEl = document.getElementById('notes');
+        if (mdSource && notesEl) {
+            notesEl.innerHTML = marked.parse(mdSource.textContent.trim());
+        }
+    </script>
+</body>
+</html>
