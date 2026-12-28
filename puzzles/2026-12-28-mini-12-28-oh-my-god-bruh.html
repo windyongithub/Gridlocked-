@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="/">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>December 28, 2026 &middot; Mini 12/28: oh my god bruh</title>
+    <link rel="icon" href="biggridlogo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<base href="/">
+<body class="puzzle-page">
+    <nav>
+        <div class="nav-left">
+            <img src="biggridlogo.png">
+            <a href="index.html">Home</a>
+            <a href="allxw.html">All</a>
+            <a href="about.html">About</a>
+        </div>
+        <div class="nav-right">
+            <a href="submissions.html">Submission</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="puzzle-header">
+            <h1>Mini 12/28: oh my god bruh</h1>
+            <p class="puzzle-meta">By Jamixiy &middot; December 28, 2026</p>
+        </div>
+
+        <div class="puzzle-notes" id="notes"></div>
+        <script type="text/markdown" id="notes-source">*Constructor's Note*:
+
+
+*Thanks to Frisco17 and Pranav Daryanani for test-solving*</script>
+
+        <div class="puzzle-embed">
+                    </div>
+    </main>
+
+    <footer>
+        <div>gridlockedcrosswords [at] gmail [dot] com</div>
+        <div><i>Gridlocked!</i></div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+    <script>
+        var mdSource = document.getElementById('notes-source');
+        var notesEl = document.getElementById('notes');
+        if (mdSource && notesEl) {
+            notesEl.innerHTML = marked.parse(mdSource.textContent.trim());
+        }
+    </script>
+</body>
+</html>
